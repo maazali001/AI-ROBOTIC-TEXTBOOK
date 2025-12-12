@@ -16,14 +16,14 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: 'https://Syedakhizra.github.io',
+  url: 'https://maazali001.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'Syedakhizra', // Usually your GitHub org/user name.
+  organizationName: 'maazali001', // Usually your GitHub org/user name.
   projectName: 'ai-robotics-textbook', // Usually your repo name.
 
   onBrokenLinks: 'throw',
@@ -45,7 +45,7 @@ const config: Config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/Syedakhizra/ai-robotics-textbook/tree/main/',
+            'https://github.com/maazali001/AI-ROBOTIC-TEXTBOOK/tree/main/',
         },
 
         theme: {
@@ -79,7 +79,7 @@ const config: Config = {
               },
       
               {
-                href: 'https://github.com/Syedakhizra/Ai-Robotic-TextBook.git',
+                href: 'https://github.com/maazali001/AI-ROBOTIC-TEXTBOOK',
                 label: 'GitHub',
                 position: 'right',
               },
@@ -97,33 +97,13 @@ const config: Config = {
                   },
                 ],
               },
-              {
-                title: 'Community',
-                items: [
-            {
-              label: 'X',
-              href: 'https://x.com/syedakhizra00?s=11',
-            },
-            {
-              label: 'LinkedIn',
-              href: 'https://www.linkedin.com/in/syeda-khizra-hussain-5826262b9',
-            },
-            {
-              label: 'Stack Overflow',
-              href: 'https://stackoverflow.com/questions/tagged/docusaurus',
-            },
-            {
-              label: 'Discord',
-              href: 'https://discordapp.com/invite/docusaurus',
-            },
-          ],
-        },
+        
         {
           title: 'More',
           items: [
             {
               label: 'GitHub',
-              href: 'https://github.com/Syedakhizra/Ai-Robotic-TextBook.git',
+              href: 'https://github.com/maazali001/AI-ROBOTIC-TEXTBOOK',
             },
           ],
         },
